@@ -1,0 +1,39 @@
+[
+  {
+    "target": "EGFR", "kind": "genetic", "source_id": "SYNTHETIC:study-A",
+    "source_url": "", "claim": "合成演示记录：遗传关联线索；不是真实研究结论。",
+    "context": {"disease": "SYNTHETIC disease", "species": "Homo sapiens", "tissue": "SYNTHETIC tissue", "cell_type": "SYNTHETIC cell", "phenotype": "SYNTHETIC disease burden"},
+    "direction": "unknown", "intervention": "inhibit", "curated": true, "curator": "synthetic-demo",
+    "independence_id": "SYNTHETIC:cohort-A", "limitations": ["完全虚构，仅用于验证软件流程。"]
+  },
+  {
+    "target": "EGFR", "kind": "perturbation", "source_id": "SYNTHETIC:experiment-B",
+    "source_url": "", "claim": "合成演示记录：在指定条件下干预改善表型；不是真实实验。",
+    "context": {"disease": "SYNTHETIC disease", "species": "Homo sapiens", "tissue": "SYNTHETIC tissue", "cell_type": "SYNTHETIC cell", "phenotype": "SYNTHETIC disease burden"},
+    "direction": "supports", "intervention": "inhibit", "curated": true, "curator": "synthetic-demo",
+    "independence_id": "SYNTHETIC:experiment-B",
+    "quality": {"qc_passed": true, "controls_present": true, "biological_replicates": 3, "replicate_unit": "donor"},
+    "details": {"experiment_id": "SYNTHETIC-B", "phenotype": "SYNTHETIC disease burden", "timepoint": "48 h", "dose": "synthetic dose", "effect_size": -0.4, "effect_scale": "synthetic standardized difference", "adjusted_p_value": 0.02, "analysis_method": "synthetic fixture; no actual statistical analysis"},
+    "limitations": ["完全虚构，仅用于验证软件流程。"]
+  },
+  {
+    "target": "EGFR", "kind": "perturbation", "source_id": "SYNTHETIC:experiment-C",
+    "source_url": "", "claim": "合成反证：同一干预及表型出现相反结论。",
+    "context": {"disease": "SYNTHETIC disease", "species": "Homo sapiens", "tissue": "SYNTHETIC tissue", "cell_type": "SYNTHETIC cell", "phenotype": "SYNTHETIC disease burden"},
+    "direction": "opposes", "intervention": "inhibit", "curated": true, "curator": "synthetic-demo",
+    "independence_id": "SYNTHETIC:experiment-C",
+    "quality": {"qc_passed": true, "controls_present": true, "biological_replicates": 3, "replicate_unit": "donor"},
+    "details": {"experiment_id": "SYNTHETIC-C", "phenotype": "SYNTHETIC disease burden", "timepoint": "48 h", "dose": "synthetic dose", "effect_size": 0.3, "effect_scale": "synthetic standardized difference", "adjusted_p_value": 0.03, "analysis_method": "synthetic fixture; no actual statistical analysis"},
+    "limitations": ["完全虚构，仅用于验证软件流程。"]
+  },
+  {
+    "target": "IL6", "kind": "perturbation", "source_id": "SYNTHETIC:failed-QC",
+    "source_url": "", "claim": "合成 QC 失败记录，不能用于支持候选。",
+    "context": {"disease": "SYNTHETIC disease", "species": "Homo sapiens", "tissue": "SYNTHETIC tissue", "cell_type": "SYNTHETIC cell", "phenotype": "SYNTHETIC disease burden"},
+    "direction": "supports", "intervention": "inhibit", "curated": true, "curator": "synthetic-demo",
+    "independence_id": "SYNTHETIC:experiment-D",
+    "quality": {"qc_passed": false, "controls_present": true, "biological_replicates": 1, "replicate_unit": "cell"},
+    "details": {"experiment_id": "SYNTHETIC-D", "phenotype": "SYNTHETIC disease burden", "timepoint": "48 h", "dose": "synthetic dose", "effect_size": -0.9, "effect_scale": "synthetic standardized difference", "adjusted_p_value": null, "analysis_method": "synthetic fixture; no actual statistical analysis"},
+    "limitations": ["QC 不通过，且将细胞错误计作独立重复；完全虚构。"]
+  }
+]

@@ -1,0 +1,31 @@
+# Local Python runtime
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.DS_Store
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.streamlit_uploads/
+.launcher/
+.launcher.json
+靶点发现.app/
+
+# Research corpus, generated outputs and session records
+data/
+output/
+runs/
+research_runs/
+chat_sessions/
+backups/
+*.log
+*.sqlite*
+
+# Keep documentation prose; large retrieval exports stay local
+docs/**
+!docs/**/
+!docs/**/*.md

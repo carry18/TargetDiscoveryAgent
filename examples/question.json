@@ -1,0 +1,13 @@
+{
+  "disease": "lung adenocarcinoma",
+  "disease_id": "",
+  "candidates": ["EGFR"],
+  "species": "Homo sapiens",
+  "tissue": "lung",
+  "cell_type": "",
+  "phenotype": "",
+  "intervention": "inhibit",
+  "max_results": 3,
+  "drug_queries": {"EGFR": ["osimertinib"]},
+  "evidence_files": []
+}

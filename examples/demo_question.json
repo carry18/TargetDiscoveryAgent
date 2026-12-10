@@ -1,0 +1,9 @@
+{
+  "disease": "SYNTHETIC disease",
+  "candidates": ["EGFR", "IL6"],
+  "tissue": "SYNTHETIC tissue",
+  "cell_type": "SYNTHETIC cell",
+  "phenotype": "SYNTHETIC disease burden",
+  "intervention": "inhibit",
+  "evidence_files": ["demo_evidence.json"]
+}
